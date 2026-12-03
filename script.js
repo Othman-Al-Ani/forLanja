@@ -26,5 +26,8 @@ var x = document.getElementById("love");
     x.style.display = "block";
   
     container.style.display = "none";
+document.body.style.backgroundImage = "url('rose.gif')"; 
+
+  document.body.style.backgroundAttachment="fixed";
   
  }
