@@ -1,38 +1,33 @@
 body {
-  background-color: rgb(247, 209, 194);
-   align-items: center;
-   width: 100%;
+    background-color: rgb(247, 209, 194);
+    align-items: center;
+    width: 100%;
 
 }
 
 
 
 h1 {
-  color: #b50b0b;
-  text-align: center;
+    color: #b50b0b;
+    text-align: center;
 }
 
-p {
-  font-family: verdana;
-  font-size: larger;
-  color: #3b0303;
 
-  
-}
 
-#buttons{
+
+#buttons {
     max-width: 80%;
     margin: auto;
     align-items: center;
 
-  
+
 }
 
-.button{
-      cursor: pointer;  
+.button {
+    cursor: pointer;
     text-align: center;
-        background-color: aliceblue;
-    border-radius: 30%;
+    background-color: aliceblue;
+    border-radius: 40%;
     border-color: black;
     border-style: solid;
     width: 25%;
@@ -41,24 +36,25 @@ p {
     padding-right: 10%;
     margin: 5%;
     margin-left: 25%;
-
+    
+  font-weight: bold;
 }
 
-#love{
-  display: none;
-    
+#love {
+    display: none;
+
     text-align: center;
 
     max-width: 100%;
-   padding-top: 10%;
+    padding-top: 10%;
 
 }
-img{
+
+img {
 
     position: fixed;
     top: 0px;
     left: 0px;
     width: 100%;
-   
-}
 
+}

@@ -4,7 +4,6 @@ const box = document.getElementById("no");
 const container = document.getElementById("main");
 
 
-// Let box listen for mouseover
 function hideNo(event) {
 
     const x = Math.random() * window.innerWidth- box.offsetWidth;
